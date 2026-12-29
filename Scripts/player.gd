@@ -4,8 +4,8 @@ extends CharacterBody2D
 const JUMP_SPEED = 800.0
 const JUMP_COOL  = 0.2
 
-const ROTATE_MAX = deg_to_rad(30.0)
-const ROTATE_SPEED = 3.0
+const CENTER_FORCE = 0.9
+const TURN_FORCE   = 10.0
 
 var inf_timer   = 0.0
 var jump_buffer = INF
@@ -35,7 +35,10 @@ func _physics_process(delta: float) -> void:
 		jump_buffer = INF
 		velocity = JUMP_SPEED * direction
 	
-	rotation = ROTATE_MAX * sin(ROTATE_SPEED * inf_timer)
+	var turn_dir = Input.get_axis("ui_left", "ui_right")
+	rotation += turn_dir * TURN_FORCE * (1.0 / (abs(rotation) + 1.0)) * delta
+	
+	rotation *= CENTER_FORCE
 	move_and_slide()
 
 
