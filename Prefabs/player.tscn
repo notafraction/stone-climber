@@ -13,7 +13,7 @@ texture = ExtResource("2_5wxv7")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1919546280]
 position = Vector2(0, -7)
-polygon = PackedVector2Array(0, 7, 2, 3, 2, -19, -2, -19, -2, 3)
+polygon = PackedVector2Array(0, 7, 2, 3, 2, 0, 2, -15, 2, -19, -2, -19, -2, -15, -2, 0, -2, 3)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=767409526]
 position_smoothing_enabled = true
