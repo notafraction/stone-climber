@@ -2,11 +2,16 @@
 
 [ext_resource type="Texture2D" uid="uid://cps3lutkwdmjy" path="res://Assets/button.png" id="1_xmt8n"]
 [ext_resource type="Script" uid="uid://dswol0okag7qv" path="res://Scripts/start.gd" id="2_02kpm"]
+[ext_resource type="PackedScene" uid="uid://bky4fber8nyu6" path="res://Prefabs/ring.tscn" id="3_02kpm"]
+[ext_resource type="Script" uid="uid://c3mqwlsujb42o" path="res://Scripts/rdisp.gd" id="4_ql4ve"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_b71xg"]
 font_size = 128
 
 [sub_resource type="LabelSettings" id="LabelSettings_ql4ve"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xmt8n"]
+font_size = 64
 
 [node name="End" type="Control" unique_id=522911234]
 layout_mode = 3
@@ -45,5 +50,19 @@ offset_bottom = 364.0
 scale = Vector2(4, 4)
 text = "RESTART"
 label_settings = SubResource("LabelSettings_ql4ve")
+
+[node name="Ring" parent="." unique_id=257175993 instance=ExtResource("3_02kpm")]
+position = Vector2(47, 46)
+scale = Vector2(4, 4)
+
+[node name="Label3" type="Label" parent="." unique_id=1196218332]
+layout_mode = 0
+offset_left = 99.0
+offset_top = 2.0
+offset_right = 189.0
+offset_bottom = 90.0
+text = "× 0"
+label_settings = SubResource("LabelSettings_xmt8n")
+script = ExtResource("4_ql4ve")
 
 [connection signal="pressed" from="TextureButton" to="TextureButton" method="_on_pressed"]

@@ -10,7 +10,7 @@ const LVL_6 = preload("uid://lgrim8i54vrs")  # End
 
 var player: CharacterBody2D
 var curr_level = 0
-var rings: Array = [false, false, false, false, false]
+var rings: Array = [false, false, false, false, false, false, false, false]
 
 func advance_scene():
 	curr_level += 1
@@ -19,7 +19,7 @@ func advance_scene():
 		get("LVL_" + str(curr_level)))
 
 func collect_ring():
-	rings[curr_level] = true
+	rings[curr_level - 1] = true
 
 func die():
 	player.die()
