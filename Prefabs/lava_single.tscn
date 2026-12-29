@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dek5mfd44vblm"]
+
+[ext_resource type="Texture2D" uid="uid://cpyn8w0yika2g" path="res://Assets/lava.png" id="1_3al1j"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kggim"]
+atlas = ExtResource("1_3al1j")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hw1bi"]
+atlas = ExtResource("1_3al1j")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wnnqb"]
+atlas = ExtResource("1_3al1j")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hwu7o"]
+atlas = ExtResource("1_3al1j")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vmphi"]
+atlas = ExtResource("1_3al1j")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lwsfr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kggim")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hw1bi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wnnqb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hwu7o")
+}],
+"loop": 1,
+"name": &"flow",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vmphi")
+}],
+"loop": 1,
+"name": &"solid",
+"speed": 5.0
+}]
+
+[node name="LavaSingle" type="AnimatedSprite2D" unique_id=486128642]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_lwsfr")
+animation = &"flow"
+frame_progress = 0.08991823

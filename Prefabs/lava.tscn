@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cqjiafpwt7rbj"]
+
+[ext_resource type="Script" uid="uid://difn6n2h67orl" path="res://Scripts/lava.gd" id="1_dljru"]
+
+[node name="Lava" type="Node2D" unique_id=1422322773]
+script = ExtResource("1_dljru")

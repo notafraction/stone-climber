@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://4jtyjl2nix8u"]
+
+[ext_resource type="Script" uid="uid://bqyynvu1bvuso" path="res://Scripts/death.gd" id="1_2gnl4"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_2gnl4"]
+
+[node name="DeathFloor" type="Area2D" unique_id=874900731]
+script = ExtResource("1_2gnl4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1943565474]
+shape = SubResource("WorldBoundaryShape2D_2gnl4")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

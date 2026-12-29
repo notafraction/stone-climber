@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://bky4fber8nyu6"]
+
+[ext_resource type="Script" uid="uid://d3n630cajhjmb" path="res://Scripts/ring.gd" id="1_7fkve"]
+[ext_resource type="Texture2D" uid="uid://cmdmw0p50mjyu" path="res://Assets/rings.png" id="2_7fkve"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_166xh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_awbbd"]
+atlas = ExtResource("2_7fkve")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vcmao"]
+atlas = ExtResource("2_7fkve")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_05yn4"]
+atlas = ExtResource("2_7fkve")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_do48r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_awbbd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vcmao")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_05yn4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Ring" type="Area2D" unique_id=257175993]
+script = ExtResource("1_7fkve")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=811458201]
+shape = SubResource("CircleShape2D_166xh")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1184496435]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_do48r")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

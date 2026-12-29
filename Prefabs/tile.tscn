@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bwa02lkdhsnct"]
+
+[ext_resource type="Texture2D" uid="uid://bihv6l5vbpnsv" path="res://Assets/blue.png" id="1_hacnt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hacnt"]
+size = Vector2(64, 64)
+
+[node name="Tile" type="StaticBody2D" unique_id=787431604]
+
+[node name="Blue" type="Sprite2D" parent="." unique_id=1096131901]
+texture_filter = 1
+scale = Vector2(4, 4)
+texture = ExtResource("1_hacnt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1849400517]
+shape = SubResource("RectangleShape2D_hacnt")
