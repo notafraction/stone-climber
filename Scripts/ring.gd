@@ -2,6 +2,7 @@ extends Area2D
 
 
 func _ready() -> void:
+	if Globals.rings[Globals.curr_level]: queue_free()
 	$AnimatedSprite2D.play("default")
 
 

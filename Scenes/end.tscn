@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://lgrim8i54vrs"]
+
+[ext_resource type="Texture2D" uid="uid://cps3lutkwdmjy" path="res://Assets/button.png" id="1_xmt8n"]
+[ext_resource type="Script" uid="uid://dswol0okag7qv" path="res://Scripts/start.gd" id="2_02kpm"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_b71xg"]
+font_size = 128
+
+[sub_resource type="LabelSettings" id="LabelSettings_ql4ve"]
+
+[node name="End" type="Control" unique_id=522911234]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="." unique_id=394507533]
+texture_filter = 1
+layout_mode = 0
+offset_left = 267.0
+offset_top = 156.0
+offset_right = 868.0
+offset_bottom = 331.0
+text = "YOU WIN!"
+label_settings = SubResource("LabelSettings_b71xg")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=2036221305]
+texture_filter = 1
+layout_mode = 0
+offset_left = 314.0
+offset_top = 328.0
+offset_right = 378.0
+offset_bottom = 344.0
+scale = Vector2(8, 8)
+texture_normal = ExtResource("1_xmt8n")
+script = ExtResource("2_02kpm")
+
+[node name="Label2" type="Label" parent="." unique_id=392086628]
+texture_filter = 1
+layout_mode = 0
+offset_left = 439.0
+offset_top = 341.0
+offset_right = 506.0
+offset_bottom = 364.0
+scale = Vector2(4, 4)
+text = "RESTART"
+label_settings = SubResource("LabelSettings_ql4ve")
+
+[connection signal="pressed" from="TextureButton" to="TextureButton" method="_on_pressed"]
