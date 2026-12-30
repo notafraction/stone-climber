@@ -112,11 +112,11 @@ terrain_set_0/terrain_0/name = "Terrain 0"
 terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
 sources/0 = SubResource("TileSetAtlasSource_os8ru")
 
-[sub_resource type="Gradient" id="Gradient_4bcgh"]
+[sub_resource type="Gradient" id="Gradient_6fik6"]
 colors = PackedColorArray(0, 0, 0.8862745, 1, 1, 0, 1, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_6fik6"]
-gradient = SubResource("Gradient_4bcgh")
+gradient = SubResource("Gradient_6fik6")
 fill_from = Vector2(0.6880342, 0.7136752)
 fill_to = Vector2(0.34188035, 0.3846154)
 

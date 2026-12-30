@@ -84,6 +84,7 @@ offset_left = -3756.0
 offset_top = -2014.0
 offset_right = 4436.0
 offset_bottom = 2082.0
+mouse_filter = 2
 texture = SubResource("GradientTexture2D_t3us6")
 
 [connection signal="pressed" from="TextureButton" to="TextureButton" method="_on_pressed"]

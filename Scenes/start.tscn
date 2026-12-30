@@ -20,6 +20,9 @@ gradient = SubResource("Gradient_gw65t")
 fill_from = Vector2(0.6880342, 0.7136752)
 fill_to = Vector2(0.34188035, 0.3846154)
 
+[sub_resource type="LabelSettings" id="LabelSettings_lb6bl"]
+font = ExtResource("3_5ogh5")
+
 [node name="Start" type="Control" unique_id=1160850738]
 layout_mode = 3
 anchors_preset = 0
@@ -64,6 +67,16 @@ offset_left = -4096.0
 offset_top = -2048.0
 offset_right = 4096.0
 offset_bottom = 2048.0
+mouse_filter = 2
 texture = SubResource("GradientTexture2D_5ogh5")
+
+[node name="Label3" type="Label" parent="." unique_id=1431219966]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 65.0
+offset_bottom = 31.0
+text = "alpha-3"
+label_settings = SubResource("LabelSettings_lb6bl")
 
 [connection signal="pressed" from="TextureButton" to="TextureButton" method="_on_pressed"]
