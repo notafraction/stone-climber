@@ -6,4 +6,4 @@ func _ready() -> void:
 	for ring in Globals.rings:
 		if ring:
 			total_rings += 1
-	text = "×" + " " + str(total_rings)
+	text = "x" + " " + str(total_rings)

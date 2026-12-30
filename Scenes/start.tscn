@@ -2,8 +2,23 @@
 
 [ext_resource type="Texture2D" uid="uid://cps3lutkwdmjy" path="res://Assets/button.png" id="1_3bxa3"]
 [ext_resource type="Script" uid="uid://dswol0okag7qv" path="res://Scripts/start.gd" id="2_r48yj"]
+[ext_resource type="FontFile" uid="uid://bayc5s3p4vtj3" path="res://Assets/Minecraft.ttf" id="3_5ogh5"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_r48yj"]
+font = ExtResource("3_5ogh5")
+font_size = 64
+
+[sub_resource type="LabelSettings" id="LabelSettings_5ogh5"]
+font = ExtResource("3_5ogh5")
+font_size = 128
+
+[sub_resource type="Gradient" id="Gradient_gw65t"]
+colors = PackedColorArray(0, 0, 0.8862745, 1, 1, 0, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_5ogh5"]
+gradient = SubResource("Gradient_gw65t")
+fill_from = Vector2(0.6880342, 0.7136752)
+fill_to = Vector2(0.34188035, 0.3846154)
 
 [node name="Start" type="Control" unique_id=1160850738]
 layout_mode = 3
@@ -25,23 +40,30 @@ script = ExtResource("2_r48yj")
 [node name="Label" type="Label" parent="." unique_id=858102917]
 texture_filter = 1
 layout_mode = 0
-offset_left = 474.0
-offset_top = 350.0
-offset_right = 522.0
-offset_bottom = 373.0
-scale = Vector2(4, 4)
+offset_left = 466.0
+offset_top = 374.0
+offset_right = 686.0
+offset_bottom = 438.0
 text = "START"
 label_settings = SubResource("LabelSettings_r48yj")
 
 [node name="Label2" type="Label" parent="." unique_id=1696561860]
 texture_filter = 1
 layout_mode = 0
-offset_left = 361.0
-offset_top = 124.0
-offset_right = 469.0
-offset_bottom = 147.0
-scale = Vector2(4, 4)
+offset_left = 167.0
+offset_top = 168.0
+offset_right = 999.0
+offset_bottom = 296.0
 text = "Pogo Climber"
-label_settings = SubResource("LabelSettings_r48yj")
+label_settings = SubResource("LabelSettings_5ogh5")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=583273191]
+z_index = -4096
+layout_mode = 0
+offset_left = -4096.0
+offset_top = -2048.0
+offset_right = 4096.0
+offset_bottom = 2048.0
+texture = SubResource("GradientTexture2D_5ogh5")
 
 [connection signal="pressed" from="TextureButton" to="TextureButton" method="_on_pressed"]

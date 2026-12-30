@@ -112,6 +112,14 @@ terrain_set_0/terrain_0/name = "Terrain 0"
 terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
 sources/0 = SubResource("TileSetAtlasSource_os8ru")
 
+[sub_resource type="Gradient" id="Gradient_4bcgh"]
+colors = PackedColorArray(0, 0, 0.8862745, 1, 1, 0, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_yue0m"]
+gradient = SubResource("Gradient_4bcgh")
+fill_from = Vector2(0.6880342, 0.7136752)
+fill_to = Vector2(0.34188035, 0.3846154)
+
 [node name="LevelRoot" type="Node2D" unique_id=519935262]
 
 [node name="Player" parent="." unique_id=1677113782 instance=ExtResource("1_8hx2h")]
@@ -135,3 +143,11 @@ scale = Vector2(4, 4)
 
 [node name="DeathFloor" parent="." unique_id=874900731 instance=ExtResource("5_yue0m")]
 position = Vector2(0, 500)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1158080877]
+z_index = -4096
+offset_left = -4096.0
+offset_top = -2048.0
+offset_right = 4096.0
+offset_bottom = 2048.0
+texture = SubResource("GradientTexture2D_yue0m")
