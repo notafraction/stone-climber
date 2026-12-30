@@ -42,7 +42,6 @@ func _physics_process(delta: float) -> void:
 	rotation += turn_dir * TURN_FORCE * (1.0 / (abs(rotation) + 1.0)) * delta
 	rotation *= pow(CENTER_FORCE, delta * 60.0)
 	
-	print(velocity.angle())
 	move_and_slide()
 
 
