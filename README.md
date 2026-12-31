@@ -1,15 +1,14 @@
+# What this is
+
+This is a video game made by me about a pogo stick trying to beat levels. 
+Further info and screen shots can be found in the Game Info section. 
+This project did not use AI at all. 
+
 # Important info
 
 If you were looking to play the game, find it here:
 
 [https://notafraction.itch.io/pogo-climber](https://notafraction.itch.io/pogo-climber)
-
-This project did not use AI at all. 
-
-This is a game made in the Godot game engine for Voyage, a Hack Club program. 
-You can find more details about them here:
-
-[https://hackclub.com/](https://hackclub.com/)
 
 # Setup
 
@@ -20,6 +19,13 @@ git clone https://github.com/notafraction/stone-climber/
 ```
 
 Note that Godot Engine `4.8-stable` was used to create this project. 
+
+# Why I made it
+
+This is a game made in the Godot game engine for Voyage, a Hack Club program. 
+You can find more details about them here:
+
+[https://hackclub.com/](https://hackclub.com/)
 
 # Game info
 
