@@ -4,10 +4,22 @@ If you were looking to play the game, find it here:
 
 [https://notafraction.itch.io/pogo-climber](https://notafraction.itch.io/pogo-climber)
 
+This project did not use AI at all. 
+
 This is a game made in the Godot game engine for Voyage, a Hack Club program. 
 You can find more details about them here:
 
 [https://hackclub.com/](https://hackclub.com/)
+
+# Setup
+
+Clone the repository and open the `project.godot` in the Godot Engine. 
+
+```bash
+git clone https://github.com/notafraction/stone-climber/
+```
+
+Note that Godot Engine `4.8-stable` was used to create this project. 
 
 # Game info
 
